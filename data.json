@@ -1,0 +1,9 @@
+{
+  "item_registry": {
+    "Torpedo": {"value": 1500000, "taxable": true},
+    "Volt Bike": {"value": 80000, "taxable": false},
+    "Donut": {"value": 1000, "taxable": true}
+  },
+  "user_inventories": {},
+  "coin_flips": {}
+}
